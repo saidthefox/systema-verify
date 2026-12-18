@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "rulesetHash": "ac5d1943041015a373178aceca6d7f19c2be88df576bffcd25a515ee5a6f6691",
+  "hashAlgorithm": "sha256 over sorted core filename + NUL + exact file bytes",
+  "protocols": [
+    1,
+    2
+  ],
+  "activation": null,
+  "status": "candidate",
+  "files": {
+    "src/core/activation.ts": "be354b78d4d4fa853e56c8304236c2b54b7c97926c943a4d74a27e2f2695d203",
+    "src/core/attesters.ts": "bc8e44ad26370fbf526d770fe3e18d218788b33215c318824015158678e33f94",
+    "src/core/canonical.ts": "c48d5ce022286cf702882cd9da31802e91e61994bde4c4ec53bf6aa680dacb16",
+    "src/core/coin-lots.ts": "bedf35750a7e2c8e46ec63a7d339805381c21cf220a13353e715a24da750ba5c",
+    "src/core/corrections.ts": "8b7f180d08b664632cdbe0060361347e6d6b415abd39d7940018e20c8b03267e",
+    "src/core/definitions.ts": "fc4e501ecf20916ae9ead53242d7af76f00178e6037b0ad999c7531cd0e98f8d",
+    "src/core/dials.ts": "22776d51356e8943dd3b215f59eade5861fd44e0f220e9e4059fbcacd52997f0",
+    "src/core/effects.ts": "7af87aa470dab1418bcee4ebda9bc876c4a26a04dc344ff4a1e6af159c5a888e",
+    "src/core/forge-receipts.ts": "376132bf6375fa0fe66fdf2146d41178160e7ce5a5b30ccdad98078eed2ae14d",
+    "src/core/founding-fleet.ts": "432b9a77eb38f47094a47c07df1793504bad79b2330bf41e038edd1e714eb399",
+    "src/core/graph.ts": "b7d302f46e738a7d3fa5be76a925bc60ac608fb67cfed0717262d782ce9b83ea",
+    "src/core/index.ts": "ab7d0e965ce74eccc9262d8a85c8aabee697374b352a07e46a9fb7303f824e09",
+    "src/core/ingot-manifest.ts": "ef073af333d4d58bb140bcfdf6a167c9cea94b1a876428a49513c13078034793",
+    "src/core/invariants.ts": "6d7f83014bb624bc67887453651cb077d628a37579092678ab78e5a0a9b35eb7",
+    "src/core/ladder.ts": "f593103c934a62d9e95c2fe5bb2b2a519357488363f01afb7c0da973cdf58c72",
+    "src/core/language-subtags.ts": "484b8b6edd06ef9f9c1b57f70c9e644bbc7b9cd3a5512eb1a942043d46e7fa5d",
+    "src/core/limits.ts": "76db67712c31527198bb01afc6d5e26428d4ca68e295dd09032082b841944958",
+    "src/core/math.ts": "dae3c03d30f3baeec15a345b1bd2af16848ec1bc67ee1781b0d210522f6d0b4c",
+    "src/core/names.ts": "5efb57f97294f47d9a3229fea93b2718d58db292346e101fa3709c193f4862cf",
+    "src/core/protocol-v2.ts": "5cd1115f91b2623bbab696d2ae854d7dd4c5250ad910ededad812d5f55e9f815",
+    "src/core/protocol.ts": "e28e6468358ccbd4bfb4bfb7f84cf7c677545dfd278b9e418ad5395efbd78d08",
+    "src/core/reducer.ts": "f3ad901b973a8ffcf18c38bfdc4ba61a8702a61a7dbbdb1b6327a56298eab69c",
+    "src/core/ruleset-policy.ts": "d6285b44b8720436fdc7af5a2e9b73bf43b348e49ae5a5c9987137b935646704",
+    "src/core/sealed.ts": "d6b17d6fa3947804d2a144f3100cc1e00f93c691432ceaf2a358ac9ec1ab23b4",
+    "src/core/sequencer.ts": "ed608b5d0e64e88aac02a3e3081a6273d76cb679ee8f08601a3d99e3954d928a",
+    "src/core/sortition.ts": "6ab512ccc0d7aae1ea2aebafd229e0e2acf57114942208a6e5daef5c691b23b1",
+    "src/core/tongue.ts": "7d0326a939ddec3fdb89c552ada0a0f9a5559703a7aa3746b18d1e59722bcebd",
+    "src/core/types.ts": "73a23934a34337eb741a75dbdac8fa4ce53f1d5a4586588231da83742d956d3d",
+    "src/core/verify.ts": "83256e9d9b3a5c3f2df96e6e918cc268116774b8887aef9cd86bd386d4b5025c"
+  },
+  "limitations": [
+    "Protocol-v1 events do not carry a rulesetHash, so this artifact is not retroactive evidence of which source admitted them.",
+    "The baseline is retained for forward comparison and for a future recorded protocol activation."
+  ]
+}

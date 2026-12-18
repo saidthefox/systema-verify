@@ -1,0 +1,40 @@
+{
+  "name": "systema-verify",
+  "version": "1.1.0",
+  "description": "Verify the Systema Constructum record with retained decision rules and compare it with a World Chain checkpoint.",
+  "keywords": [
+    "systema-constructum",
+    "verification",
+    "append-only-log",
+    "event-sourcing",
+    "world-chain",
+    "ontology"
+  ],
+  "homepage": "https://systema.quartermachines.website",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saidthefox/systema-verify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/saidthefox/systema-verify/issues"
+  },
+  "bin": {
+    "systema-verify": "bin/systema-verify"
+  },
+  "scripts": {
+    "verify": "tsx verify.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run typecheck"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "tsx": "4.22.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "typescript": "^5.0.0"
+  }
+}

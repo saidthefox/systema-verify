@@ -1,0 +1,296 @@
+{
+  "format": 1,
+  "artifacts": [
+    {
+      "rulesetHash": "26c02214e170dc34f16c5f237d72ee469ce843d68e40318efb7daf29c2cec2ac",
+      "path": "rulesets/26c02214e170dc34f16c5f237d72ee469ce843d68e40318efb7daf29c2cec2ac",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "294fc9996caa6413b7b0ccbf851fb84203fa62958a143b8b0ca9b518aacad782",
+      "path": "rulesets/294fc9996caa6413b7b0ccbf851fb84203fa62958a143b8b0ca9b518aacad782",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "3264becad3ccd1920178fb46b1333b6684c86e5c55ff6790bcde7b44660d0902",
+      "path": "rulesets/3264becad3ccd1920178fb46b1333b6684c86e5c55ff6790bcde7b44660d0902",
+      "status": "compatibility-baseline",
+      "protocols": [
+        1
+      ]
+    },
+    {
+      "rulesetHash": "33c2c02f065b8a77e387651ab16ddf109899623ffac2fbf0aebdf6a772b98a96",
+      "path": "rulesets/33c2c02f065b8a77e387651ab16ddf109899623ffac2fbf0aebdf6a772b98a96",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "378acbbfde1cea6b86d79fc51252238f33b350cef2f2bd0361b0fe8e7643b767",
+      "path": "rulesets/378acbbfde1cea6b86d79fc51252238f33b350cef2f2bd0361b0fe8e7643b767",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "4482e35e9efcd9ed2f6462108ae83138c0b5c82c8049a605937de7b9e8afbaaf",
+      "path": "rulesets/4482e35e9efcd9ed2f6462108ae83138c0b5c82c8049a605937de7b9e8afbaaf",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "4504cc55b354ec2d6f834f8e938aa0fe2faa5c01f200445b80e48d4005e49a55",
+      "path": "rulesets/4504cc55b354ec2d6f834f8e938aa0fe2faa5c01f200445b80e48d4005e49a55",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "48c5702b860c799196945d6b1ba186154a27404afd44273facf5bc4183246c8b",
+      "path": "rulesets/48c5702b860c799196945d6b1ba186154a27404afd44273facf5bc4183246c8b",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "507cad2ef7c810411d7efdf6282c1bf69fe8e724f16af52f6492cd52ffb6db1a",
+      "path": "rulesets/507cad2ef7c810411d7efdf6282c1bf69fe8e724f16af52f6492cd52ffb6db1a",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "5b95185d8c484b8d07e65c7376a9db757e6fa67867e3e433aef12758f40e7ff9",
+      "path": "rulesets/5b95185d8c484b8d07e65c7376a9db757e6fa67867e3e433aef12758f40e7ff9",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "5c529ff6cdc2cfd656fc3b9d70939f975146a5d248e06fa11285ba25797e10b6",
+      "path": "rulesets/5c529ff6cdc2cfd656fc3b9d70939f975146a5d248e06fa11285ba25797e10b6",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "634441a358f7a702f3801d26b370dd0bc2339519dfb08d23abf62e0a47d7b1c5",
+      "path": "rulesets/634441a358f7a702f3801d26b370dd0bc2339519dfb08d23abf62e0a47d7b1c5",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "63f749598c2b074b7987bf1e3a510ee8af1346b5e4f2bca6430f2213c6c01c26",
+      "path": "rulesets/63f749598c2b074b7987bf1e3a510ee8af1346b5e4f2bca6430f2213c6c01c26",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "654b30879ad715cf701a95fa8c3eefcb10905c1ddf4e1d1fd128b055f32dc7cc",
+      "path": "rulesets/654b30879ad715cf701a95fa8c3eefcb10905c1ddf4e1d1fd128b055f32dc7cc",
+      "status": "unrecoverable",
+      "protocols": [
+        1,
+        2
+      ],
+      "unrecoverable": {
+        "reason": "Two manifest-addressed macOS AppleDouble sidecars were not retained and their exact bytes cannot be reconstructed from the surviving corpus.",
+        "missingFiles": [
+          "src/core/._forge-receipts.ts",
+          "src/core/._protocol-v2.ts"
+        ]
+      }
+    },
+    {
+      "rulesetHash": "6a878105d5e62fa3177e72364fcf9f77a0a17110827b4cf891cc885deb5e71c6",
+      "path": "rulesets/6a878105d5e62fa3177e72364fcf9f77a0a17110827b4cf891cc885deb5e71c6",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "75d50bd943ba57095b19f3b05bf01382b66eb05d5630324d78b876e13161ba5d",
+      "path": "rulesets/75d50bd943ba57095b19f3b05bf01382b66eb05d5630324d78b876e13161ba5d",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "77b338bd5cd602ac729d041860991122d5b38855c2e8ecdf4dfa76da25f921fe",
+      "path": "rulesets/77b338bd5cd602ac729d041860991122d5b38855c2e8ecdf4dfa76da25f921fe",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "7a1e29d2e8f61c6a8356410e6c7efb4bdb55bae1e9ec79f18b2b0e56f517d0bb",
+      "path": "rulesets/7a1e29d2e8f61c6a8356410e6c7efb4bdb55bae1e9ec79f18b2b0e56f517d0bb",
+      "status": "unrecoverable",
+      "protocols": [
+        1,
+        2
+      ],
+      "unrecoverable": {
+        "reason": "Two manifest-addressed macOS AppleDouble sidecars were not retained and their exact bytes cannot be reconstructed from the surviving corpus.",
+        "missingFiles": [
+          "src/core/._forge-receipts.ts",
+          "src/core/._protocol-v2.ts"
+        ]
+      }
+    },
+    {
+      "rulesetHash": "8399fd5e9586e4f661b552761d1c6e01971cfaf99e55eba013912577f949cb15",
+      "path": "rulesets/8399fd5e9586e4f661b552761d1c6e01971cfaf99e55eba013912577f949cb15",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "955f3108ad5aafd013405e122196ed8daa50249d6b963793bec4cfcc817ed5ff",
+      "path": "rulesets/955f3108ad5aafd013405e122196ed8daa50249d6b963793bec4cfcc817ed5ff",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "9b151a7b8c6fc092211279f2a3c26940655b7246db41d21f93a99ecc43279e4a",
+      "path": "rulesets/9b151a7b8c6fc092211279f2a3c26940655b7246db41d21f93a99ecc43279e4a",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "9c4bd897d0dd02c73b8d91b0ec98a05f7c03217602476c3a2c36dae0b733a3bd",
+      "path": "rulesets/9c4bd897d0dd02c73b8d91b0ec98a05f7c03217602476c3a2c36dae0b733a3bd",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "a1fc681ab0ec4f5caf2a5884ffffc8d63df3ba4ce8e5fdb0007a1bdb3bbba0ca",
+      "path": "rulesets/a1fc681ab0ec4f5caf2a5884ffffc8d63df3ba4ce8e5fdb0007a1bdb3bbba0ca",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "a645c4f7f10f2974e4d07748f08285a7cfb54b0c1bd6f26f5f456b96821556ef",
+      "path": "rulesets/a645c4f7f10f2974e4d07748f08285a7cfb54b0c1bd6f26f5f456b96821556ef",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "ac5d1943041015a373178aceca6d7f19c2be88df576bffcd25a515ee5a6f6691",
+      "path": "rulesets/ac5d1943041015a373178aceca6d7f19c2be88df576bffcd25a515ee5a6f6691",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "b4345092bce3a3e1294acfa73ee2e4d7637f80b6e92af7d2f9fa8faf563462e7",
+      "path": "rulesets/b4345092bce3a3e1294acfa73ee2e4d7637f80b6e92af7d2f9fa8faf563462e7",
+      "status": "compatibility-baseline",
+      "protocols": [
+        1
+      ]
+    },
+    {
+      "rulesetHash": "cc340a56a4651a1878a68c7bdc7ca72e11d9f354990d6a8f99aa121c703e2853",
+      "path": "rulesets/cc340a56a4651a1878a68c7bdc7ca72e11d9f354990d6a8f99aa121c703e2853",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "db8c6f501402fbb3ae14a63f9632331a3b2cf9021516a5452cd980541cfd57b2",
+      "path": "rulesets/db8c6f501402fbb3ae14a63f9632331a3b2cf9021516a5452cd980541cfd57b2",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "ee7e5c4efce9f9fa4e70ac5bba5e6ecda9e26a75b5d8a71598b42bd985b861cb",
+      "path": "rulesets/ee7e5c4efce9f9fa4e70ac5bba5e6ecda9e26a75b5d8a71598b42bd985b861cb",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "f3879d983d3d2d4198cad9dcb9bcca6ab87e216b944e0bf59ff46847a452a7f0",
+      "path": "rulesets/f3879d983d3d2d4198cad9dcb9bcca6ab87e216b944e0bf59ff46847a452a7f0",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    },
+    {
+      "rulesetHash": "f482478cae2c2be6d5ea2599e0e6cf3d3e90f8c7a123e935e72701db77e0756e",
+      "path": "rulesets/f482478cae2c2be6d5ea2599e0e6cf3d3e90f8c7a123e935e72701db77e0756e",
+      "status": "candidate",
+      "protocols": [
+        1,
+        2
+      ]
+    }
+  ]
+}
